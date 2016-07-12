@@ -6,11 +6,11 @@ If you don't want to read through all that text, I've tried my best to summarize
 
 It's still recommended that you check out the actual guide itself if you run into any issues going through the 'quick & dirty' version. 
 
-**Check to see if you're an admin on your computer/laptop** 
+### Check to see if you're an admin on your computer/laptop
 
 It's likely that you are and this is a needless step. If you want to check anyway, go to the Apple menu > System Preferences > Users and Groups to check the status of the current user (you). It should say underneath that you're an admin. If it doesn't, then you'll need to see the IT folks on second floor in order to change the setting. 
 
-**Install Xcode** 
+### Install Xcode
 
 Xcode is Apple's proprietary development suite... and it's no longer coupled with the command line in the most recent releases of the OS. Open up the **Terminal** app on your computer. You can find it under Applications > Utilities. Keep it pinned to your dashboard as you'll find yourself using this often, unless you have a preference. 
 
