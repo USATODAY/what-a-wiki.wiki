@@ -1,5 +1,3 @@
-# Adobe Suite 
-
 The Adobe Suite is a set of a variety of Adobe products/programs, e.g. Premiere, Photoshop, Illustrator etc. Check to see if your laptop is equipped with Adobe Suite. If not, in order to get the programs you'll need installed on your laptop, you need to see your approval manager (Brent Jones) to obtain permission, as you'll need it when you talk to tech services. 
 
 Depending on what you're interested in doing, sometimes installing the entire Suite isn't necessary. however, these are just a few recommendations: Premiere, Illustrator, Muse, Photoshop, Encode, Audition, Acrobat, inDesign and After Effects. 
