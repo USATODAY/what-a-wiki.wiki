@@ -1,5 +1,3 @@
-# What is Slack? 
-
 First and foremost, [Slack](https://slack.com/) is a messaging app... And that's about it. It makes collaboration with others a little easier as you are able to share content and get feedback immediately (so as long as the other folks are online, of course). You will need a username and a password before you can begin using it. Create it using your USA TODAY email address. 
 
 If you want to have Slack on the go, you can download the mobile application on the Apple Store or on Google Play, depending on your phone type. 
