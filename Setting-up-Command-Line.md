@@ -11,9 +11,11 @@ It's still recommended that you check out the actual guide itself if you run int
 It's likely that you are and this is a needless step. If you want to check anyway, go to the Apple menu > System Preferences > Users and Groups to check the status of the current user (you). It should say underneath that you're an admin. If it doesn't, then you'll need to see the IT folks on second floor in order to change the setting. 
 
 **Install Xcode** 
+
 Xcode is Apple's proprietary development suite... and it's no longer coupled with the command line in the most recent releases of the OS. Open up the **Terminal** app on your computer. You can find it under Applications > Utilities. Keep it pinned to your dashboard as you'll find yourself using this often, unless you have a preference. 
 
 Then, open it up and install the command line tools through the following command: 
+
 `xcode-select --install` 
 
 **Note**: If you are having issues with using certain programs created, check to see what version of Node you have installed as some newer versions may not be compatible yet. For example, unless it has been changed, use of the usat-interactive-graphics repository on GitHub will not work versions of Node above 4.X.X. 
