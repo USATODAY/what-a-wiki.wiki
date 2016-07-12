@@ -1,0 +1,16 @@
+# What is Slack? 
+
+First and foremost, [Slack](https://slack.com/) is a messaging app... And that's about it. It makes collaboration with others a little easier as you are able to share content and get feedback immediately (so as long as the other folks are online, of course). You will need a username and a password before you can begin using it. Create it using your USA TODAY email address. 
+
+If you want to have Slack on the go, you can download the mobile application on the Apple Store or on Google Play, depending on your phone type. 
+
+It is recommended that instead of using Slack through the browser that you consider downloading the Slack App on the Mac App Store. That way, you'll be able to get notifications on your laptop directly. It makes keeping track of messages a lot easier and a lot more fluid so it doesn't interrupt your work flow. 
+
+USA TODAY has its own channel. Within that channel, there are a variety of groups. You'll want to join the following: 
+
++ #interactive-team
++ #design
++ #general 
++ #random 
+
+Just to name a few! Make sure you ask your manager, **Shawn Sullivan**, to help give you access to the USA TODAY channel. 
