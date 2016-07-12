@@ -1,1 +1,7 @@
-Welcome to the what-a-wiki wiki!
+Dear Intern: 
+
+Congratulations and welcome to the Interactive News team! You'll be working with a great and enthusiastic team of developers, graphic artists/designers and journalists. Make the most of it, since time'll fly by before you know it. 
+
+This wiki is meant to make it easier for you to submerge yourself into the workplace and to be able to hit the ground running. If you don't need it because you're all powerful and skilled, then kudos to you. There may be some things in there that you'll find useful, like vocabulary used throughout the team or even just hints and tips on programs that you may already be familiar with. 
+
+You'll do amazing things here, undoubtedly, as news is always developing and changing. Your voice will be heard and you'll get to tell some amazing stories through powerful platforms. 
