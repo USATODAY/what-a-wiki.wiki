@@ -1,0 +1,5 @@
+So you'll need a file transfer protocol application in order to effectively collaborate with those on your team and on other teams. Unfortunately, the application that comes with the Mac OS by default does not allow you to edit the files in the FTP folders. This means that you won't be able to update and drop in files as you please. 
+
+So that means that you'll need a different FTP. Your laptop should have come with **CyberDuck**. The icon is a rubber duck and should be found in your Applications folder. It's a little annoying to use, but it's not difficult to handle. In order to be connected to a server, you'll need to click on "Open Connection." 
+
+You'll need the server's IP address and the username and the password to required to get into the server in order to connect to your desired server. Ask your manager and/or your team members for more information in regards to authentication information. 
