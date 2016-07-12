@@ -18,5 +18,7 @@ Then, open it up and install the command line tools through the following comman
 
 `xcode-select --install` 
 
+You can [download](developer.apple.com/downloads/index.action) it through Apple as well, but you'll have to register or log into your Apple ID for it. 
+
 **Note**: If you are having issues with using certain programs created, check to see what version of Node you have installed as some newer versions may not be compatible yet. For example, unless it has been changed, use of the usat-interactive-graphics repository on GitHub will not work versions of Node above 4.X.X. 
 
