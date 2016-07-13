@@ -34,7 +34,9 @@ Enter in your password when prompted and hit enter again. Then type this line to
 
 After doing so, your terminal should read 
 
-`Your system is ready to brew` if Homebrew is properly installed and its tools are working. 
+`Your system is ready to brew` 
+
+if Homebrew is properly installed and its tools are working. 
 
 If you're having issues, visit Homebrew's website to troubleshoot. 
 
