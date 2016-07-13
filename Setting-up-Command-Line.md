@@ -20,5 +20,23 @@ Then, open it up and install the command line tools through the following comman
 
 You can [download](developer.apple.com/downloads/index.action) it through Apple as well, but you'll have to register or log into your Apple ID for it. 
 
+### Homebrew 
+
+Keep terminal open as you'll need it to install [Homebrew](http://brew.sh/), which, according to the NPR guide, is "like the Mac app store for programming tools." 
+
+In order to install Homebrew, copy/paste this command into the terminal and hit "enter." 
+
+`ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/ins/tall)"` 
+
+Enter in your password when prompted and hit enter again. Then type this line to test Homebrew. 
+
+`brew doctor` 
+
+After doing so, your terminal should read 
+
+`Your system is ready to brew` if Homebrew is properly installed and its tools are working. 
+
+If you're having issues, visit Homebrew's website to troubleshoot. 
+
 **Note**: If you are having issues with using certain programs created, check to see what version of Node you have installed as some newer versions may not be compatible yet. For example, unless it has been changed, use of the usat-interactive-graphics repository on GitHub will not work versions of Node above 4.X.X. 
 
