@@ -40,5 +40,21 @@ if Homebrew is properly installed and its tools are working.
 
 If you're having issues, visit Homebrew's website to troubleshoot. 
 
+After Homebrew's been installed, you have to edit `~/.bash_profile` to make sure that you can use what you've just downloaded. The `bash_profile` is like a configuration file for your terminal. You can use an editor for this, but, following the NPR guide, we'll use the `nano`. 
+
+Open the bash_profile with this command. 
+
+`nano ~/.bash_profile` 
+
+Then type this line of code at the very top.
+
+`export PATH=/usr/local/bin:$PATH`
+
+Once you've added that line, you can save the file by hitting the keys control + O. Leave the file name as is when it prompts you for it, then hit enter to save. Hit control + X to exit. You'll be back at the command line, and you'll need to update your terminal session with the following code. 
+
+`source ~/.bash_profile` 
+
+[under construction]
+
 **Note**: If you are having issues with using certain programs created, check to see what version of Node you have installed as some newer versions may not be compatible yet. For example, unless it has been changed, use of the usat-interactive-graphics repository on GitHub will not work versions of Node above 4.X.X. 
 
