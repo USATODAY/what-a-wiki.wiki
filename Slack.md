@@ -19,10 +19,12 @@ It's a pretty straightforward app, to be frank. If you've used iMessage or age-o
 
 To get you started, here are some tips and tricks and basic etiquette rules of Slack. 
 
-+ If you need to get a hold of someone on Slack or talking to specifically to a few people in a group, consider @[username] them. It will notify them of the message in a much quicker way. 
++ If you need to get a hold of someone on Slack or talking to specifically to a few people in a group, consider @[username] them. It will notify them of the message in a much quicker way. Don't include the brackets, though. 
 
 + There are tips on how to format your message on the Slack app itself, just below the text box. When you're talking about code and/or discussing errors that happen, consider using the options provided below it. Use the preformatted type for errors and other outputs from the command line. Use the code type for ... well, code. 
 
 + You're able to react to people's messages! Hover over the message that you want to react to and click on the smiley face with the plus sign next to it. Through here, there will be a pop-up or a drop-down that will show you the emoticons available to you. 
 
 + You can also message yourself directly on Slack as well! It's an easy and mostly convenient way to keep track of your to-do list or to bounce ideas off of yourself. You can keep files and links there if you want as well, but keep in mind that depending on how often you've set your messages to delete, these messages could disappear! 
+
++For more tips and tricks, check out this (one)[https://slackhq.com/11-useful-tips-for-getting-the-most-of-slack-5dfb3d1af77#.fgh9eiufz] provided by Slack HQ. 
