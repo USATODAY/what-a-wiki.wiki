@@ -27,4 +27,4 @@ To get you started, here are some tips and tricks and basic etiquette rules of S
 
 + You can also message yourself directly on Slack as well! It's an easy and mostly convenient way to keep track of your to-do list or to bounce ideas off of yourself. You can keep files and links there if you want as well, but keep in mind that depending on how often you've set your messages to delete, these messages could disappear! 
 
-+For more tips and tricks, check out this (one)[https://slackhq.com/11-useful-tips-for-getting-the-most-of-slack-5dfb3d1af77#.fgh9eiufz] provided by Slack HQ. 
++For more tips and tricks, check out this [one](https://slackhq.com/11-useful-tips-for-getting-the-most-of-slack-5dfb3d1af77#.fgh9eiufz) provided by Slack HQ. 
