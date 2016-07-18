@@ -23,4 +23,6 @@ To get you started, here are some tips and tricks and basic etiquette rules of S
 
 + There are tips on how to format your message on the Slack app itself, just below the text box. When you're talking about code and/or discussing errors that happen, consider using the options provided below it. Use the preformatted type for errors and other outputs from the command line. Use the code type for ... well, code. 
 
-+ 
++ You're able to react to people's messages! Hover over the message that you want to react to and click on the smiley face with the plus sign next to it. Through here, there will be a pop-up or a drop-down that will show you the emoticons available to you. 
+
++ You can also message yourself directly on Slack as well! It's an easy and mostly convenient way to keep track of your to-do list or to bounce ideas off of yourself. You can keep files and links there if you want as well, but keep in mind that depending on how often you've set your messages to delete, these messages could disappear! 
