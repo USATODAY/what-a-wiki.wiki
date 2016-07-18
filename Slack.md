@@ -12,3 +12,7 @@ USA TODAY has its own channel. Within that channel, there are a variety of group
 + #random 
 
 Just to name a few! Make sure you ask your manager, **Shawn Sullivan**, to help give you access to the USA TODAY channel. 
+
+## How to use Slack 
+
+It's a pretty straightforward app, to be frank. If you've used iMessage or age-old messengers like AIM, Yahoo!Messenger or the prehistorical MSN Messenger, then you'll get the gist of it. You're able to send people on your team and outside of your team messages directly and within groups. 
