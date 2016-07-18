@@ -15,4 +15,10 @@ Just to name a few! Make sure you ask your manager, **Shawn Sullivan**, to help 
 
 ## How to use Slack 
 
-It's a pretty straightforward app, to be frank. If you've used iMessage or age-old messengers like AIM, Yahoo!Messenger or the prehistorical MSN Messenger, then you'll get the gist of it. You're able to send people on your team and outside of your team messages directly and within groups. 
+It's a pretty straightforward app, to be frank. If you've used iMessage or age-old messengers like AIM, Yahoo!Messenger or the prehistorical MSN Messenger, then you'll get the gist of it. You're able to send people on your team and outside of your team messages directly and within groups. It's also easy to drop a Google Hangout link in the app as well. 
+
+To get you started, here are some tips and tricks and basic etiquette rules of Slack. 
+
++ If you need to get a hold of someone on Slack or talking to specifically to a few people in a group, consider @[username] them. It will notify them of the message in a much quicker way. 
+
++ There are tips on how to format your message on the Slack app itself, just below the text box. When you're talking about code and/or discussing errors that happen, consider using `` for code and ``` ``` for errors. 
