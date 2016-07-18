@@ -54,7 +54,12 @@ Once you've added that line, you can save the file by hitting the keys control +
 
 `source ~/.bash_profile` 
 
-[under construction]
+
+Now let's talk about Python. Install Python using this code. 
+
+`brew install python` 
+
+Next, we're going to install virtualenv and virtualenvwrapper. These tools help isolate Python projects into their own projects and spaces so that you can have different versions of software for each project without having to deal with compatibility issues. 
 
 **Note**: If you are having issues with using certain programs created, check to see what version of Node you have installed as some newer versions may not be compatible yet. For example, unless it has been changed, use of the usat-interactive-graphics repository on GitHub will not work versions of Node above 4.X.X. 
 
