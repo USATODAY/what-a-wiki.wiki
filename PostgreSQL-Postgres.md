@@ -9,6 +9,8 @@ Hopefully, you were able to install Postgres through the NPR guide on how to set
 
 If not, please check that section out first and then come back for the rest of it. 
 
+### Creating Databases 
+
 In order to create a new database, you will need to enter in the following command in the command line.
 
 `createdb <name of database>` 
