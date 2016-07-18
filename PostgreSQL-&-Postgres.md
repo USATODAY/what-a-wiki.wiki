@@ -5,7 +5,7 @@ At the current moment, the app connects to the production database when ran loca
 ## PostgreSQL/Postgres? 
 But, wait, what is Postgres? Is it different than PostgreSQL? PostgreSQL is a server process, which manages the database files, accepts connections to the database from client applications and performs actions on behalf of the clients. The database server program, on the other hand, is called Postgres. Will you need to know SQL in order to use Postgres? The short and long answer is no. 
 
-Hopefully, you were able to install Postgres through the NPR guide on how to set up your laptop/computer for development. 
+Hopefully, you were able to install Postgres through the NPR guide on how to set up your laptop/computer for development. If you have apps for the Postgres or anything related to it, it will cause conflicts with the setup for the local database. 
 
 If not, please check that section out first and then come back for the rest of it. 
 
@@ -19,3 +19,6 @@ In order to delete the database, you must enter the following line.
 
 `dropdb <name of database>` 
 
+## Starting the Database Server 
+
+In order to access the database, you'll need to start the database server. You have a few o
