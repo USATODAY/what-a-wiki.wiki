@@ -1,4 +1,4 @@
-![](http://www.imghans.com/wp-content/uploads/2015/05/Welcome-In-Green-Background.png)
+![](http://i.imgur.com/1LFcwZD.png)
 
 Dear Intern: 
 
