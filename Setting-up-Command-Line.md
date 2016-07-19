@@ -59,7 +59,35 @@ Now let's talk about Python. Install Python using this code.
 
 `brew install python` 
 
-Next, we're going to install virtualenv and virtualenvwrapper. These tools help isolate Python projects into their own projects and spaces so that you can have different versions of software for each project without having to deal with compatibility issues. 
+Installing other versions of Python won't hurt you, either. The version of Python installed is 2.7.1. If you have Python version 3.X.X. for some reason installed, it won't hurt you.   
+
+Next, we're going to install virtualenv and virtualenvwrapper. These tools help isolate Python projects into their own projects and spaces so that you can have different versions of software for each project without having to deal with compatibility issues. Through the homebrewed version of Python, we are given `pip` for free with the installation. 
+
+To install virtualenv and virtualenvwrapper, type the following. 
+
+`pip install virtualenv virtualenvwrapper` 
+
+### The difference between virtualenv and virtualenvwrapper 
+
+`virtualenv` is the actual environment that you'll be using. `virtualenvwrapper` helps you access the environment and the variables from your path. 
+
+Time to open up and edit the `~/.bash_profile` again. 
+
+`nano ~/.bash_profile` 
+
+then add this line below the one you just added a while back: 
+
+`source /usr/local/bin/virtualenvwrapper_lazy_sh` 
+
+Save and exit out of `nano` using control + O, enter, and then control + X. 
+
+To make sure you've properly saved your `PATH` variables, type `less ~/.bash_profile`. It should look like this: 
+
+`export PATH=/usr/local/bin:$PATH`
+`source /usr/local/bin/virtualenvwrapper_lazy.sh` 
+
+To exit `less`, press "Q". 
+
 
 **Note**: If you are having issues with using certain programs created, check to see what version of Node you have installed as some newer versions may not be compatible yet. For example, unless it has been changed, use of the usat-interactive-graphics repository on GitHub will not work versions of Node above 4.X.X. 
 
