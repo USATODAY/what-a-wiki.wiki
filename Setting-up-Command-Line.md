@@ -89,6 +89,27 @@ To make sure you've properly saved your `PATH` variables, type `less ~/.bash_pro
 
 To exit `less`, press "Q". 
 
+### Node 
+
+We'll need Node in order to use LESS, which is used to write CSS, the language that helps make websites look nice. We'll also need to install NPM as well, which is Node's version of `pip` or Homebrew (they're like app stores for these specific languages). 
+
+In order to install node using Homebrew, type: 
+
+`brew install node` 
+
+and then install a global node module for compiling LESS into CSS by typing: 
+
+`npm install -g less` 
+
+Then add Node to your ~./bash_profile like you did for Homebrew and virtualwrapper. 
+
+After you do, add the following line below the previous two: 
+
+`export NODE_PATH = /usr/local/lib/node_modules` 
+
+Save and exit using controL + O, enter, and then control + X. Type `source ~/.bash_profile` one more time to update your session. 
+
+... And that's about it! Check out the guide itself for other tips and tricks and possibly other neat programs that you'll maybe want to use. 
 
 **Note**: If you are having issues with using certain programs created, check to see what version of Node you have installed as some newer versions may not be compatible yet. For example, unless it has been changed, use of the usat-interactive-graphics repository on GitHub will not work versions of Node above 4.X.X. 
 
