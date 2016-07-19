@@ -21,7 +21,7 @@ To get you started, here are some tips and tricks and basic etiquette rules of S
 
 + If you need to get a hold of someone on Slack or want to talk to a few people in a group, consider @[username] them. Don't include the brackets, though. Or consider messaging them directly so that you don't spam the group chat. 
 
-+ There are tips on how to format your message on the Slack app itself, just below the text box. When you're talking about code and/or discussing errors that happen, consider using the options provided below it. Use the preformatted type for errors and other outputs from the command line. Use the code type for ... well, code. 
++ If you need to address the whole channel, simply type @channel somewhere in your message. If you just need to address those who are online and on the channel, type @here somewhere in your message. It's recommended that you don't do @channel in a large group as everyone will be notified of your message, regardless of whether or not they're online or offline. 
 
 + You're able to react to people's messages! Hover over the message that you want to react to and click on the smiley face with the plus sign next to it. Through here, there will be a pop-up or a drop-down that will show you the emoticons available to you. 
 
@@ -29,7 +29,7 @@ To get you started, here are some tips and tricks and basic etiquette rules of S
 
 + It's important to let people know when you're here and when you leave. Pop in with a 'hello' or a 'good morning/good afternoon/good evening.' Sign out with a simple 'goodnight' or 'see you tomorrow.' It's all up to you. 
 
-+ If you need to address the whole channel, simply type @channel somewhere in your message. If you just need to address those who are online and on the channel, type @here somewhere in your message. It's recommended that you don't do @channel in a large group as everyone will be notified of your message, regardless of whether or not they're online or offline. 
++ There are tips on how to format your message on the Slack app itself, just below the text box. When you're talking about code and/or discussing errors that happen, consider using the options provided below it. Use the preformatted type for errors and other outputs from the command line. Use the code type for ... well, code. 
 
 + Bots! Bots! Bots! An example of this is Slack's own bot, the Slackbot. Bots aren't real people, and they are created and exist mostly to automate basic tasks or even silly things. Check out examples of bots [here](https://usatoday.slack.com/apps/category/At0EFT6813-brilliant-bots). If you want to try your hand at a bot, check this guide out [here](https://api.slack.com/bot-users).
 
