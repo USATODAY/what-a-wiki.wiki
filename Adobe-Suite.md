@@ -5,10 +5,12 @@ Depending on what you're interested in doing, sometimes installing the entire Su
 For shortcuts for some Adobe programs, here are a few cool links to check out: 
 
 ## Premiere 
-[http://www.derek-lieu.com/2014/07/08/26-simple-tricks-for-faster-editing-premiere-pro-cc/](http://www.derek-lieu.com/2014/07/08/26-simple-tricks-for-faster-editing-premiere-pro-cc/)
+[26 Simple Tricks For Faster Editing (Premiere Pro CC)](http://www.derek-lieu.com/2014/07/08/26-simple-tricks-for-faster-editing-premiere-pro-cc/)
+[Adobe Premiere Tutorials](https://helpx.adobe.com/premiere-pro/tutorials.html)
 
 ## After Effects 
-[https://www.rocketstock.com/blog/10-essential-after-effects-tricks/](https://www.rocketstock.com/blog/10-essential-after-effects-tricks/)
+[10 Essential After Effects Tricks](https://www.rocketstock.com/blog/10-essential-after-effects-tricks/)
+[Adobe After Effects Tutorials](https://helpx.adobe.com/after-effects/tutorials.html)
 
 ## Illustrator 
 [http://www.creativebloq.com/illustrator/shortcuts-5132938](http://www.creativebloq.com/illustrator/shortcuts-5132938)
