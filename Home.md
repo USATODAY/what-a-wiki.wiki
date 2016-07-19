@@ -1,3 +1,5 @@
+![](http://www.imghans.com/wp-content/uploads/2015/05/Welcome-In-Green-Background.png)
+
 Dear Intern: 
 
 Congratulations and welcome to the Interactive News team! You'll be working with a great and enthusiastic team of developers, graphic artists/designers and journalists. Make the most of it, since time'll fly by before you know it. 
