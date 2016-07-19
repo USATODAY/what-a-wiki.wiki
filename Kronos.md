@@ -13,6 +13,6 @@ If you are taking a break, you will need to indicate that within your timecard. 
 In other words, it should look something like this. 
 
               TIME IN | TIME OUT 
-Monday     |   900A   | 1200P
-----------------------------------
-Monday     |   1230P  | 500P
+     Monday     |   900A   | 1200P
+    ----------------------------------
+     Monday     |   1230P  | 500P
