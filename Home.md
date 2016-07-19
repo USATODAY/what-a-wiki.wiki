@@ -1,4 +1,4 @@
-![](http://i.imgur.com/1LFcwZD.png)
+![](http://i.imgur.com/EbOHM1W.png)
 
 Dear Intern: 
 
