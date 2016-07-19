@@ -12,6 +12,8 @@ If you are taking a break, you will need to indicate that within your timecard. 
 
 In other words, it should look something like this. 
 
+EX: It's Monday. You come into work at 9:00 AM. You break for lunch at noon. You come back from lunch at 12:30 PM. You leave to go home at 5:00 PM. 
+
                    TIME IN | TIME OUT 
      Monday     |   900A   | 1200P
     ----------------------------------
