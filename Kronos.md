@@ -2,7 +2,7 @@ Understandably, you want to get paid. Maybe you lost the email detailing how to 
 
 In order to access Kronos, you will need to be connected to the USA TODAY network in some way. If you are looking to working remotely, please see the "Working Remotely" page for how to connect to the network remotely. Once you are connected, you will be prompted by Kronos for your username and password. This is the same username and password you use when logging into your work laptop, email, etc. 
 
-Alright, now, lunch unfortunately isn't included in the deal. You are allotted about thirty minutes for lunch, and those do not count towards your hours worked. You may want to bookmark the page that you were directed to for quick access. 
+Alright, now, lunch unfortunately isn't included in the deal. You are allotted about thirty minutes for lunch, and that half hour does not count towards your hours worked. You may want to bookmark the page that you were directed to for quick access. 
 
 You will need to enter in times in this format: `900A` or `230P`. 
 
