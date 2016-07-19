@@ -1,4 +1,4 @@
-Taking it from the PostgreSQL guide, PostgreSQL is "an object-relational database management system (ORDBMS) based on POSTGRES..." In our case, we'll mostly use it for when we need to access the usat-interactive-admin files to make changes or to add another application. 
+Taking it from the [PostgreSQL guide](https://www.postgresql.org/files/documentation/pdf/9.5/postgresql-9.5-US.pdf), PostgreSQL is "an object-relational database management system (ORDBMS) based on POSTGRES..." In our case, we'll mostly use it for when we need to access the usat-interactive-admin files to make changes or to add another application. 
 
 At the current moment, the app connects to the production database when ran locally by default. To change this behavior, you'll need to make sure you have Postgres installed and running and then modify the local settings to the point to the local database. 
 
