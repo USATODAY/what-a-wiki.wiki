@@ -6,13 +6,17 @@ For shortcuts for some Adobe programs, here are a few cool links to check out:
 
 ## Premiere 
 [26 Simple Tricks For Faster Editing (Premiere Pro CC)](http://www.derek-lieu.com/2014/07/08/26-simple-tricks-for-faster-editing-premiere-pro-cc/)
+
 [Adobe Premiere Tutorials](https://helpx.adobe.com/premiere-pro/tutorials.html)
 
 ## After Effects 
 [10 Essential After Effects Tricks](https://www.rocketstock.com/blog/10-essential-after-effects-tricks/)
+
 [Adobe After Effects Tutorials](https://helpx.adobe.com/after-effects/tutorials.html)
 
 ## Illustrator 
-[http://www.creativebloq.com/illustrator/shortcuts-5132938](http://www.creativebloq.com/illustrator/shortcuts-5132938)
+[18 Illustrator shortcuts to speed up your workflow](http://www.creativebloq.com/illustrator/shortcuts-5132938)
+
+[Adobe Illustrator](https://helpx.adobe.com/illustrator/tutorials.html)
 
 Of course, there are also tutorials available on YouTube and on Adobe's website as well! 
