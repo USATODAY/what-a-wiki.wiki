@@ -1,1 +1,5 @@
-[uc]
+Understandably, you want to get paid. Maybe you lost the email detailing how to use Kronos. Maybe you didn't even read that email. Either way, [Kronos](https://lawson01.ent.gci:8301/timekeeper/clw0081?scrapp=emp), while it can be a pain and a half to navigate, is fairly easy to use and to keep track of your worked hours. 
+
+In order to access Kronos, you will need to be connected to the USA TODAY network in some way. If you are looking to working remotely, please see the "Working Remotely" page for how to connect to the network remotely. Once you are connected, you will be prompted by Kronos for your username and password. This is the same username and password you use when logging into your work laptop, email, etc. 
+
+Alright, now, lunch unfortunately isn't included in the deal. You are allotted about thirty minutes for lunch, and those do not count towards your hours worked. You may want to bookmark the page that you were directed to for quick access. 
