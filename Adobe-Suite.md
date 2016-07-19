@@ -17,6 +17,6 @@ For shortcuts for some Adobe programs, here are a few cool links to check out:
 ## Illustrator 
 [18 Illustrator shortcuts to speed up your workflow](http://www.creativebloq.com/illustrator/shortcuts-5132938)
 
-[Adobe Illustrator](https://helpx.adobe.com/illustrator/tutorials.html)
+[Adobe Illustrator Tutorials](https://helpx.adobe.com/illustrator/tutorials.html)
 
 Of course, there are also tutorials available on YouTube and on Adobe's website as well! 
