@@ -84,6 +84,7 @@ Save and exit out of `nano` using control + O, enter, and then control + X.
 To make sure you've properly saved your `PATH` variables, type `less ~/.bash_profile`. It should look like this: 
 
 `export PATH=/usr/local/bin:$PATH`
+
 `source /usr/local/bin/virtualenvwrapper_lazy.sh` 
 
 To exit `less`, press "Q". 
