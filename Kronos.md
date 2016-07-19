@@ -9,3 +9,10 @@ You will need to enter in times in this format: `900A` or `230P`.
 The 'A' and 'P' indicate the time in regards to AM and PM. There are no colons, and the time that you worked will be rounded to the nearest time. 
 
 If you are taking a break, you will need to indicate that within your timecard. So say that your `TIME IN` was `900A` on a Monday. You took a break at approximately 12PM. In order to indicate that, you will need to click the green arrow in order to create an extra row for the same day. When you come back from your break, you will need to clock back in in that extra row. Then, for your `TIME OUT`, that will be filled in with the time that you leave to go home. 
+
+In other words, it should look something like this. 
+
+              TIME IN | TIME OUT 
+Monday     |   900A   | 1200P
+----------------------------------
+Monday     |   1230P  | 500P
