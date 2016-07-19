@@ -11,7 +11,7 @@ USA TODAY has its own channel. Within that channel, there are a variety of group
 + #general 
 + #random 
 
-Just to name a few! Make sure you ask your manager, **Shawn Sullivan**, to help give you access to the USA TODAY channel. 
+Just to name a few! Make sure you ask your manager to help give you access to the USA TODAY channel if you don't have it. 
 
 ## How to use Slack 
 
