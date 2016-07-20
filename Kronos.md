@@ -18,3 +18,5 @@ EX: It's Monday. You come into work at 9:00 AM. You break for lunch at noon. You
      Monday     |   900A   | 1200P
     ----------------------------------
      Monday     |   1230P  | 500P
+    ----------------------------------
+     Tuesday
