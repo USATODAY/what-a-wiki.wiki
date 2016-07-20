@@ -2,4 +2,8 @@ The Interactive News team has an immense [archive of work](http://www.usatoday.c
 
 Here's a few highlighted works that you might be interested in checking out if you haven't yet: 
 
-![](http://i.imgur.com/NycRms5.jpg)(http://www.usatoday.com/pages/interactives/trump-nation/#/?_k=tg0bih)
+![](http://i.imgur.com/NycRms5.jpg)
+[TRUMP NATION](http://www.usatoday.com/pages/interactives/trump-nation/#/?_k=tg0bih)
+
+![](http://i.imgur.com/KAprnFu.jpg)
+[PUMPED DRY](http://www.usatoday.com/pages/interactives/groundwater/)
