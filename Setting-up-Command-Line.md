@@ -123,8 +123,9 @@ And then edit the ~/.bash_profile to add in a pair of easy commands for starting
 
 And then add these lines: 
 
-```alias pgdown='pg_ctl -D /usr/local/var/postgres stop -s -m fast'```
-```alias pgup='pg_ctl -D /usr/local/var/postgres -l /usr/local/var/postgres/server.log start'```
+```alias pgdown='pg_ctl -D /usr/local/var/postgres stop -s -m fast'
+
+alias pgup='pg_ctl -D /usr/local/var/postgres -l /usr/local/var/postgres/server.log start'```
 
 Save and then exit out of ```nano``` using control + O, enter, and then control + X, and update the session one more time. 
  
