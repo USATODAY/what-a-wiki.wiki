@@ -109,6 +109,34 @@ After you do, add the following line below the previous two:
 
 Save and exit using controL + O, enter, and then control + X. Type `source ~/.bash_profile` one more time to update your session. 
 
+### Postgres 
+
+Postgres is a database server, and it will prove itself to be fairly useful while you're here, hopefully. In order to install it, please follow these instructions. You'll be installing it using ```brew```. Have something else on standby, as the installation is a little slow. 
+
+In your terminal, type the following. 
+
+```brew install postgresql``` 
+
+And then edit the ~/.bash_profile to add in a pair of easy commands for starting and stopping the database server. ```pgup`` will start the server; ```pgdown``` will stop it. 
+
+```nano -` ~/.bash_profile``` 
+
+And then add these lines: 
+
+```alias pgdown='pg_ctl -D /usr/local/var/postgres stop -s -m fast'```
+```alias pgup='pg_ctl -D /usr/local/var/postgres -l /usr/local/var/postgres/server.log start'```
+
+Save and then exit out of ```nano``` using control + O, enter, and then control + X, and update the session one more time. 
+ 
+
+```source ~/.bash_profile``` 
+
+Finally, we'll initialize your Postgres server. You only need to do this once after installing it: 
+
+```initdb /usr/local/var/postgres -E utf-8``` 
+
+Then start it up using pgup. 
+
 ... And that's about it! Check out the guide itself for other tips and tricks and possibly other neat programs that you'll maybe want to use. 
 
 **Note**: If you are having issues with using certain programs created, check to see what version of Node you have installed as some newer versions may not be compatible yet. For example, unless it has been changed, use of the usat-interactive-graphics repository on GitHub will not work versions of Node above 4.X.X. 
