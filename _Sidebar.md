@@ -1,12 +1,12 @@
 ![](http://i.imgur.com/nJriBVL.png)
 
-* **Table of Contents**
-* [**Intro**](https://github.com/USATODAY/what-a-wiki/wiki)
-* [**Setting up Command Line !!!**](https://github.com/USATODAY/what-a-wiki/wiki/Setting-up-Command-Line)
-* **Software**
+**Table of Contents**
+[**Intro**](https://github.com/USATODAY/what-a-wiki/wiki)
+[**Setting up Command Line !!!**](https://github.com/USATODAY/what-a-wiki/wiki/Setting-up-Command-Line)
+**Software**
     * [Adobe Suite](https://github.com/USATODAY/what-a-wiki/wiki/Adobe-Suite)
     * [File Transfer Protocol (FTP)](https://github.com/USATODAY/what-a-wiki/wiki/File-Transfer-Protocol-(FTP))
-* **Dev/Coding** 
+**Dev/Coding** 
     * [Text Editors](https://github.com/USATODAY/what-a-wiki/wiki/Text-Editors)
     * [What is Github? Git?](https://github.com/USATODAY/what-a-wiki/wiki/What-is-GitHub%3F-Git%3F)
     * [Command Line](https://github.com/USATODAY/what-a-wiki/wiki/Command-Line)
@@ -14,9 +14,9 @@
     * [Gulp/Grunt](https://github.com/USATODAY/what-a-wiki/wiki/Gulp-&-Grunt)
     * [PostgreSQL/Postgres](https://github.com/USATODAY/what-a-wiki/wiki/PostgreSQL-&-Postgres)
     * [Standing up Projects](https://github.com/USATODAY/what-a-wiki/wiki/Standing-up-Projects)
-* **Graphics** 
+**Graphics** 
     * [Fonts](https://github.com/USATODAY/what-a-wiki/wiki/Fonts)
-* **Misc** 
+**Misc** 
     * [Vocabulary/Definitions](https://github.com/USATODAY/what-a-wiki/wiki/Definitions)
     * [Archive of Work/Samples](https://github.com/USATODAY/what-a-wiki/wiki/Directory-of-Work) 
     * [Kronos](https://github.com/USATODAY/what-a-wiki/wiki/Kronos)
