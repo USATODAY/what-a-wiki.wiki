@@ -8,5 +8,5 @@ Here's a few highlighted works that you might be interested in checking out if y
 ![](http://i.imgur.com/TxY4Duj.jpg)
 [DONALD TRUMP: THREE DECADES OF LAWSUITS](http://www.usatoday.com/pages/interactives/trump-lawsuits/) 
 
-![](http://i.imgur.com/KAprnFu.jpg)
+![](https://github.com/USATODAY/what-a-wiki/blob/master/assets/pumped-dry.jpg?raw=true)
 [PUMPED DRY](http://www.usatoday.com/pages/interactives/groundwater/)
