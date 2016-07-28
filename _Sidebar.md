@@ -14,11 +14,11 @@
     * [Gulp/Grunt](https://github.com/USATODAY/what-a-wiki/wiki/Gulp-&-Grunt)
     * [PostgreSQL/Postgres](https://github.com/USATODAY/what-a-wiki/wiki/PostgreSQL-&-Postgres)
     * [Standing up Projects](https://github.com/USATODAY/what-a-wiki/wiki/Standing-up-Projects)
+    * [Archive of Work/Samples](https://github.com/USATODAY/what-a-wiki/wiki/Directory-of-Work) 
 * **Graphics** 
     * [Fonts](https://github.com/USATODAY/what-a-wiki/wiki/Fonts)
 * **Misc** 
     * [Vocabulary/Definitions](https://github.com/USATODAY/what-a-wiki/wiki/Definitions)
-    * [Archive of Work/Samples](https://github.com/USATODAY/what-a-wiki/wiki/Directory-of-Work) 
     * [Kronos](https://github.com/USATODAY/what-a-wiki/wiki/Kronos)
     * [NewsGate](https://github.com/USATODAY/what-a-wiki/wiki/NewsGate)
     * [Resources](https://github.com/USATODAY/what-a-wiki/wiki/Resources)
