@@ -1,5 +1,6 @@
 ![](http://i.imgur.com/nJriBVL.png)
 
+* **Table of Contents**
 * [**Intro**](https://github.com/USATODAY/what-a-wiki/wiki)
 * [**Setting up Command Line !!!**](https://github.com/USATODAY/what-a-wiki/wiki/Setting-up-Command-Line)
 * **Software**
