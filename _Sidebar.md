@@ -1,7 +1,7 @@
 ![](http://i.imgur.com/nJriBVL.png)
 
 * [Intro](https://github.com/USATODAY/what-a-wiki/wiki)
-* [Setting up Command Line](https://github.com/USATODAY/what-a-wiki/wiki/Setting-up-Command-Line
+* [**Setting up Command Line**](https://github.com/USATODAY/what-a-wiki/wiki/Setting-up-Command-Line)
 * Software
     * [Adobe Suite](https://github.com/USATODAY/what-a-wiki/wiki/Adobe-Suite)
     * [File Transfer Protocol (FTP)](https://github.com/USATODAY/what-a-wiki/wiki/File-Transfer-Protocol-(FTP))
@@ -12,7 +12,7 @@
     * [Django](https://github.com/USATODAY/what-a-wiki/wiki/Django)
     * [Gulp/Grunt](https://github.com/USATODAY/what-a-wiki/wiki/Gulp-&-Grunt)
     * [PostgreSQL/Postgres](https://github.com/USATODAY/what-a-wiki/wiki/PostgreSQL-&-Postgres)
-    * (Standing up Projects)[https://github.com/USATODAY/what-a-wiki/wiki/Standing-up-Projects]
+    * [Standing up Projects](https://github.com/USATODAY/what-a-wiki/wiki/Standing-up-Projects)
 * Graphics 
     * [Fonts](https://github.com/USATODAY/what-a-wiki/wiki/Fonts)
 * Misc 
