@@ -3,3 +3,5 @@ If you're interested in web dev or even just programming in general, there are p
 But where do you even begin? 
 
 Well, the team has a standard way of initializing their projects. 
+
+[u/c]
