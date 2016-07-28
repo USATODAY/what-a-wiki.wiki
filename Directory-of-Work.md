@@ -5,7 +5,7 @@ Here's a few highlighted works that you might be interested in checking out if y
 ![](http://i.imgur.com/NycRms5.jpg)
 [TRUMP NATION](http://www.usatoday.com/pages/interactives/trump-nation/#/?_k=tg0bih)
 
-![](http://i.imgur.com/TxY4Duj.jpg)
+![](https://github.com/USATODAY/what-a-wiki/blob/master/assets/trump-nation.jpg?raw=true)
 [DONALD TRUMP: THREE DECADES OF LAWSUITS](http://www.usatoday.com/pages/interactives/trump-lawsuits/) 
 
 ![](https://github.com/USATODAY/what-a-wiki/blob/master/assets/pumped-dry.jpg?raw=true)
