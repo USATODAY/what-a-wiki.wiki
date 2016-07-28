@@ -2,7 +2,7 @@
 
 * **Table of Contents**
 * [**Intro**](https://github.com/USATODAY/what-a-wiki/wiki)
-* [**Setting up Command Line !!!**](https://github.com/USATODAY/what-a-wiki/wiki/Setting-up-Command-Line)
+* [**Setting up Command Line (!!!)**](https://github.com/USATODAY/what-a-wiki/wiki/Setting-up-Command-Line)
 * **Software**
     * [Adobe Suite](https://github.com/USATODAY/what-a-wiki/wiki/Adobe-Suite)
     * [File Transfer Protocol (FTP)](https://github.com/USATODAY/what-a-wiki/wiki/File-Transfer-Protocol-(FTP))
