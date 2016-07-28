@@ -8,6 +8,6 @@ This wiki is meant to make it easier for you to submerge yourself into the workp
 
 You'll do amazing things here as news is always developing and changing. Your voice will be heard and you'll get to tell some amazing stories through powerful platforms. Also, the team that you'll be working with are passionate about what they do, and you'll learn some amazing things from them. 
 
-Visiting the ("Setting up Command Line")[https://github.com/USATODAY/what-a-wiki/wiki/Setting-up-Command-Line] page will be the first step that you'll want to take, especially if you plan on helping with any sort of coding and programming. 
+Visiting the ["Setting up Command Line"](https://github.com/USATODAY/what-a-wiki/wiki/Setting-up-Command-Line) page will be the first step that you'll want to take, especially if you plan on helping with any sort of coding and programming. 
 
 Good luck and have fun! 
