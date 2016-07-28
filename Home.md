@@ -10,4 +10,6 @@ You'll do amazing things here as news is always developing and changing. Your vo
 
 Visiting the ["Setting up Command Line"](https://github.com/USATODAY/what-a-wiki/wiki/Setting-up-Command-Line) page will be the first step that you'll want to take, especially if you plan on helping with any sort of coding and programming. 
 
-Good luck and have fun! 
+Good luck and have fun! 👍 
+
+Last updated: 28.7.2016
