@@ -18,7 +18,3 @@ In order to create a new database, you will need to enter in the following comma
 In order to delete the database, you must enter the following line. 
 
 `dropdb <name of database>` 
-
-## Starting the Database Server 
-
-In order to access the database, you'll need to start the database server. You have a few o
